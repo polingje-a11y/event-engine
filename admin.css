@@ -1,0 +1,221 @@
+/* =============================================
+   Event Engine — Admin Styles
+   ============================================= */
+
+.ee-admin-wrap {
+    max-width: 900px;
+}
+
+.ee-admin-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 24px 0 20px;
+    border-bottom: 2px solid #e5e7eb;
+    margin-bottom: 28px;
+}
+
+.ee-admin-header h1 {
+    margin: 0 0 4px;
+    font-size: 26px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.ee-admin-subtitle {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.ee-admin-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+@media (max-width: 768px) {
+    .ee-admin-body { grid-template-columns: 1fr; }
+}
+
+.ee-admin-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.05);
+}
+
+.ee-admin-card h2 {
+    margin: 0 0 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.ee-admin-card h3 {
+    margin: 20px 0 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: #374151;
+}
+
+.ee-admin-card--info {
+    background: #f8faff;
+    border-color: #dbeafe;
+}
+
+.ee-form-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ee-form-table th,
+.ee-form-table td {
+    padding: 10px 0;
+    vertical-align: top;
+    text-align: left;
+    font-size: 13px;
+}
+
+.ee-form-table th {
+    width: 120px;
+    font-weight: 600;
+    color: #374151;
+    padding-right: 12px;
+    padding-top: 12px;
+}
+
+.ee-input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #111827;
+    background: #fff;
+    transition: border-color .15s, box-shadow .15s;
+    box-sizing: border-box;
+}
+
+.ee-input:focus {
+    outline: none;
+    border-color: #1a56db;
+    box-shadow: 0 0 0 3px rgba(26,86,219,.15);
+}
+
+.ee-hint {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #9ca3af;
+    line-height: 1.4;
+}
+
+.ee-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 20px;
+    background: #1a56db;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .15s, transform .1s;
+    margin-top: 8px;
+}
+
+.ee-btn-primary:hover {
+    background: #1e40af;
+    transform: translateY(-1px);
+}
+
+.ee-code {
+    display: block;
+    padding: 10px 14px;
+    background: #1e293b;
+    color: #7dd3fc;
+    border-radius: 7px;
+    font-size: 13px;
+    font-family: 'Courier New', monospace;
+    margin: 8px 0;
+    word-break: break-all;
+}
+
+.ee-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.ee-tag {
+    padding: 3px 10px;
+    background: #dbeafe;
+    color: #1e40af;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ---- CSS Editor ---- */
+.ee-css-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+}
+
+.ee-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 16px;
+    background: #f3f4f6;
+    color: #374151;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .15s;
+    white-space: nowrap;
+}
+.ee-btn-secondary:hover { background: #e5e7eb; }
+
+.ee-css-hint {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.ee-css-editor {
+    width: 100%;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    padding: 12px;
+    background: #1e293b;
+    color: #e2e8f0;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+/* CodeMirror overrides */
+.CodeMirror {
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 13px;
+    height: 600px;
+}
+
+/* Full-width layout when CSS editor is present */
+.ee-admin-body {
+    grid-template-columns: 3fr 2fr;
+}
