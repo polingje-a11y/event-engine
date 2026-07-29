@@ -53,32 +53,47 @@ Basic:
 
 With options:
 ```
-[event_engine columns="2" limit="6" category="Workshop"]
+[event_engine view="list" columns="2" limit="6" category="Workshop"]
+```
+
+Slider (full-width, one event at a time):
+```
+[event_engine slider="true"]
+```
+
+Carousel (multi-card auto-scrolling):
+```
+[event_engine carousel="true"]
+```
+
+Lite versions (image + title only):
+```
+[event_engine slider_lite="true"]
+[event_engine carousel_lite="true"]
 ```
 
 ### Shortcode Attributes
 
-| Attribute  | Values           | Default | Description                        |
-|------------|------------------|---------|------------------------------------|
-| `columns`  | `1`, `2`, `3`   | `3`     | Number of grid columns             |
-| `limit`    | Any number       | All     | Maximum events to display          |
-| `category` | Any string       | All     | Filter events by category value    |
+| Attribute            | Values              | Default | Description                                  |
+|----------------------|---------------------|---------|----------------------------------------------|
+| `view`               | `grid`, `list`      | `grid`  | Display layout                               |
+| `columns`            | `1` – `6`           | `4`     | Number of grid columns                       |
+| `limit`              | Any number           | All     | Maximum events to display                    |
+| `featured`           | *(bare keyword)*     | —       | Show only featured events                    |
+| `category`           | Any string           | All     | Filter events by category value              |
+| `view_layout_option` | `true`               | —       | Show grid/list toggle above the display      |
+| `slider`             | `true`               | —       | Full-width one-event-at-a-time slider        |
+| `slider_lite`        | `true`               | —       | Slider with image + title only               |
+| `carousel`           | `true`               | —       | Multi-card auto-scrolling carousel           |
+| `carousel_lite`      | `true`               | —       | Carousel with image + title only             |
 
 ---
 
-## Caching
 
-Events are cached for **5 minutes** using WordPress transients to avoid excess API calls. The cache is automatically cleared when you save settings. To clear it manually, simply re-save the settings page.
 
----
 
-## Changelog
 
-### 1.0.0
-- Initial release
-- Google Sheets API integration
-- Responsive 1/2/3 column grid
-- Auto-detection of common column headers
-- Shortcode with columns, limit, and category filtering
-- 5-minute transient caching
-- Entrance animations with IntersectionObserver
+
+## Publishing
+
+To bump the version number in `event-engine.php` and push to the `main` branch.   Generate a .zip of the plugin folder. In GitHub - Create a new release, update the tag to match version number, upload the new .zip file, and publish the release.  This makes the plugin available for download in the WordPress plugin repository.
