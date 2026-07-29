@@ -64,7 +64,7 @@ class Event_Engine_Admin {
                     </svg>
                 </div>
                 <div>
-                    <h1><?php esc_html_e( 'Event Engine', 'event-engine' ); ?></h1>
+                    <h1><?php esc_html_e( 'Event Engine', 'event-engine' ); ?> <span style="font-size:13px;font-weight:400;color:#6b7280;">v<?php echo esc_html( EVENT_ENGINE_VERSION ); ?></span></h1>
                     <p class="ee-admin-subtitle"><?php esc_html_e( 'Connect your Google Sheet to display beautiful event listings.', 'event-engine' ); ?></p>
                 </div>
             </div>

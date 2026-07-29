@@ -3,7 +3,7 @@
  * Plugin Name: Event Engine
  * Plugin URI:  https://github.com/polingje-a11y/event-engine
  * Description: Display event listings from Google Sheets in a modern, responsive grid design.
- * Version:     1.0.06
+ * Version:     1.0.07
  * Author:      Jeremy Poling
  * Author URI:  https://jeremypoling.com
  * License:     GPL-2.0+
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'EVENT_ENGINE_VERSION', '1.0.06' );
+define( 'EVENT_ENGINE_VERSION', '1.0.07' );
 define( 'EVENT_ENGINE_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'EVENT_ENGINE_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 // Always bust CSS/JS cache when files change
