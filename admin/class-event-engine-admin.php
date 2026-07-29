@@ -114,6 +114,13 @@ class Event_Engine_Admin {
                                     <p class="ee-hint"><?php esc_html_e( 'Cell range to pull. First row must be your column headers.', 'event-engine' ); ?></p>
                                 </td>
                             </tr>
+                            <tr>
+                                <th><label for="notes"><?php esc_html_e( 'Notes', 'event-engine' ); ?></label></th>
+                                <td>
+                                    <textarea id="notes" name="notes" class="ee-input" rows="4" style="width:100%;"><?php echo esc_textarea( $settings['notes'] ); ?></textarea>
+                                    <p class="ee-hint"><?php esc_html_e( 'Indicate where the Google Sheet is, the name, and under what account.', 'event-engine' ); ?></p>
+                                </td>
+                            </tr>
                         </table>
 
                         <h2 style="margin-top:28px;padding-top:20px;border-top:1px solid #f3f4f6;"><?php esc_html_e( 'Slider &amp; Carousel', 'event-engine' ); ?></h2>

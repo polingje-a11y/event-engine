@@ -11,6 +11,7 @@ class Event_Engine_Settings {
             'sheet_id'      => '',
             'sheet_name'    => '',
             'range'         => 'A1:Z1000',
+            'notes'         => '',
             'slider_speed'  => '3',
             'carousel_speed'=> '3',
         ];
@@ -29,6 +30,7 @@ class Event_Engine_Settings {
             'sheet_id'       => sanitize_text_field( $data['sheet_id']      ?? '' ),
             'sheet_name'     => sanitize_text_field( $data['sheet_name']    ?? '' ),
             'range'          => sanitize_text_field( $data['range']         ?? 'A1:Z1000' ),
+            'notes'          => sanitize_textarea_field( $data['notes']      ?? '' ),
             'slider_speed'   => max( 1, (int) ( $data['slider_speed']   ?? 3 ) ),
             'carousel_speed' => max( 1, (int) ( $data['carousel_speed'] ?? 3 ) ),
         ];
